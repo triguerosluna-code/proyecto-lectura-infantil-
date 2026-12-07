@@ -4,3 +4,153 @@ STU002,14,5.0,0.5,Sí,1.5,Digital
 STU003,8,1.5,2.0,No,4.0,Físico
 STU004,12,4.0,1.5,Sí,2.5,Asistido por IA
 STU005,16,6.0,0.0,Sí,1.0,Digital
+STU006,9,1.3,1.6,Sí,2.5,Asistido por IA
+STU007,16,3.3,1.4,Sí,2.1,Digital
+STU008,8,3.0,2.0,No,3.3,Físico
+STU009,12,4.8,0.3,No,3.0,Digital
+STU010,10,2.3,2.2,Sí,1.8,Digital
+STU011,13,4.4,1.8,Sí,3.1,Digital
+STU012,14,2.8,1.3,No,3.0,Digital
+STU013,11,4.2,0.5,Sí,1.2,Digital
+STU014,11,4.8,0.9,Sí,1.4,Asistido por IA
+STU015,13,3.0,1.2,No,3.7,Físico
+STU016,10,3.4,1.1,No,4.6,Físico
+STU017,16,3.8,1.1,No,4.3,Físico
+STU018,13,3.7,0.7,No,4.0,Físico
+STU019,11,4.0,1.2,No,2.7,Físico
+STU020,11,4.4,1.3,Sí,2.3,Digital
+STU021,13,3.0,2.4,No,2.1,Físico
+STU022,9,1.8,1.3,No,3.1,Físico
+STU023,15,4.6,2.0,No,4.0,Físico
+STU024,16,5.6,1.4,Sí,1.3,Digital
+STU025,8,4.3,1.9,Sí,1.4,Digital
+STU026,9,4.3,0.9,Sí,1.3,Asistido por IA
+STU027,10,3.4,2.0,No,2.9,Físico
+STU028,8,1.4,1.8,No,2.7,Digital
+STU029,11,4.8,1.9,Sí,1.2,Digital
+STU030,16,5.7,0.3,Sí,1.6,Digital
+STU031,14,5.9,1.6,No,4.0,Digital
+STU032,14,6.0,1.1,Sí,1.3,Digital
+STU033,11,2.0,1.0,No,2.0,Físico
+STU034,8,1.8,2.6,No,2.7,Físico
+STU035,15,3.5,0.8,No,3.3,Físico
+STU036,15,5.6,0.4,Sí,1.9,Digital
+STU037,15,5.8,0.1,Sí,1.1,Asistido por IA
+STU038,13,5.1,0.4,Sí,1.3,Digital
+STU039,10,2.5,1.3,No,4.4,Físico
+STU040,16,3.3,1.8,No,2.3,Físico
+STU041,11,2.3,1.8,Sí,1.1,Digital
+STU042,14,2.5,1.5,No,2.8,Digital
+STU043,16,5.3,1.0,Sí,1.1,Digital
+STU044,16,3.2,1.2,Sí,3.0,Digital
+STU045,16,3.6,2.2,Sí,2.3,Digital
+STU046,11,3.2,2.3,No,2.1,Físico
+STU047,9,2.7,1.8,No,2.6,Digital
+STU048,13,3.1,1.4,No,2.9,Físico
+STU049,9,1.3,2.2,No,3.5,Físico
+STU050,16,3.9,2.1,No,3.0,Digital
+STU051,10,3.0,1.7,Sí,2.8,Asistido por IA
+STU052,16,3.0,2.1,Sí,3.1,Asistido por IA
+STU053,10,2.4,2.4,No,2.8,Físico
+STU054,11,4.3,0.8,Sí,2.1,Digital
+STU055,8,1.3,1.9,Sí,2.7,Físico
+STU056,12,2.6,1.6,No,2.3,Físico
+STU057,10,3.4,2.1,No,2.4,Físico
+STU058,12,3.3,2.3,No,3.0,Físico
+STU059,11,4.1,1.1,Sí,3.1,Asistido por IA
+STU060,10,4.7,0.7,Sí,1.4,Asistido por IA
+STU061,14,2.6,2.1,Sí,2.8,Asistido por IA
+STU062,11,2.7,2.2,Sí,2.9,Asistido por IA
+STU063,11,2.4,2.5,Sí,2.9,Asistido por IA
+STU064,11,1.8,1.4,Sí,3.1,Asistido por IA
+STU065,12,3.2,1.6,No,2.9,Digital
+STU066,8,1.4,2.8,Sí,1.6,Asistido por IA
+STU067,9,3.3,1.3,No,4.8,Físico
+STU068,9,2.6,1.8,Sí,1.0,Asistido por IA
+STU069,16,5.4,1.7,Sí,1.9,Digital
+STU070,13,4.4,1.5,Sí,2.1,Asistido por IA
+STU071,14,3.6,1.8,Sí,2.5,Digital
+STU072,14,4.9,1.8,Sí,2.2,Digital
+STU073,8,2.1,1.3,No,2.9,Físico
+STU074,15,4.3,0.8,Sí,2.8,Asistido por IA
+STU075,10,3.8,1.0,Sí,1.2,Asistido por IA
+STU076,11,4.1,0.9,Sí,1.5,Físico
+STU077,15,4.9,1.6,Sí,2.3,Asistido por IA
+STU078,14,4.2,0.9,Sí,2.7,Físico
+STU079,9,4.0,0.9,No,3.3,Digital
+STU080,16,3.9,2.0,Sí,2.5,Asistido por IA
+STU081,16,5.1,1.8,No,4.0,Físico
+STU082,16,4.5,1.9,Sí,2.9,Digital
+STU083,15,3.7,1.0,Sí,2.1,Asistido por IA
+STU084,11,2.7,1.0,Sí,1.7,Digital
+STU085,16,3.3,0.9,No,2.6,Físico
+STU086,14,3.9,1.4,Sí,1.9,Digital
+STU087,8,4.0,1.8,Sí,1.8,Físico
+STU088,14,5.5,1.7,Sí,2.2,Asistido por IA
+STU089,11,3.5,1.1,No,3.9,Físico
+STU090,14,5.0,1.7,No,3.5,Asistido por IA
+STU091,14,4.6,1.5,Sí,2.9,Digital
+STU092,10,1.7,1.7,Sí,2.7,Digital
+STU093,14,3.5,2.2,No,3.3,Digital
+STU094,16,3.2,2.3,Sí,3.1,Físico
+STU095,8,3.6,2.2,Sí,1.3,Físico
+STU096,10,3.2,0.9,No,2.7,Físico
+STU097,13,2.8,1.8,No,4.3,Físico
+STU098,12,2.4,0.9,Sí,3.1,Asistido por IA
+STU099,14,5.8,0.4,Sí,1.5,Asistido por IA
+STU100,12,5.0,1.3,Sí,2.7,Asistido por IA
+STU101,13,4.1,1.6,Sí,1.0,Asistido por IA
+STU102,14,5.4,0.3,No,4.3,Físico
+STU103,10,3.0,2.0,No,4.3,Físico
+STU104,16,5.7,0.9,No,2.9,Físico
+STU105,11,4.7,0.5,No,3.3,Físico
+STU106,14,3.7,1.4,Sí,1.8,Digital
+STU107,12,3.2,2.2,No,2.0,Físico
+STU108,11,2.0,2.2,No,3.9,Digital
+STU109,15,4.3,0.5,Sí,1.5,Digital
+STU110,13,3.9,1.4,Sí,1.7,Asistido por IA
+STU111,15,3.7,1.0,Sí,1.3,Digital
+STU112,16,6.3,1.1,Sí,1.6,Asistido por IA
+STU113,16,5.1,1.9,No,3.0,Físico
+STU114,12,2.0,1.9,Sí,2.2,Asistido por IA
+STU115,10,3.7,1.9,Sí,1.6,Físico
+STU116,15,4.3,0.7,Sí,2.1,Asistido por IA
+STU117,9,2.7,1.0,No,2.4,Físico
+STU118,12,2.3,1.3,No,3.7,Físico
+STU119,11,4.5,1.0,No,3.6,Físico
+STU120,14,3.6,1.7,Sí,3.1,Asistido por IA
+STU121,11,3.9,1.0,Sí,2.2,Digital
+STU122,10,1.5,1.9,No,2.6,Físico
+STU123,12,4.5,1.1,Sí,2.7,Asistido por IA
+STU124,11,3.2,1.6,No,4.3,Digital
+STU125,9,1.5,2.5,No,4.6,Digital
+STU126,15,3.2,1.9,No,3.4,Digital
+STU127,15,4.3,1.4,No,3.7,Digital
+STU128,8,1.3,2.8,No,4.7,Físico
+STU129,12,4.0,1.8,Sí,2.0,Digital
+STU130,12,2.6,1.8,No,2.3,Físico
+STU131,13,3.7,1.1,Sí,1.9,Digital
+STU132,15,3.8,2.2,No,3.3,Físico
+STU133,13,3.1,0.9,No,4.3,Digital
+STU134,8,3.3,1.6,No,3.0,Físico
+STU135,15,4.9,1.6,Sí,3.0,Digital
+STU136,15,5.8,0.9,Sí,2.8,Asistido por IA
+STU137,10,2.6,0.9,No,4.4,Físico
+STU138,9,2.9,1.0,No,4.0,Físico
+STU139,16,5.5,0.8,Sí,2.0,Digital
+STU140,10,2.8,2.4,No,4.4,Digital
+STU141,12,4.7,1.8,Sí,1.6,Asistido por IA
+STU142,8,2.0,1.5,No,3.4,Asistido por IA
+STU143,10,3.1,1.5,Sí,1.8,Asistido por IA
+STU144,13,5.3,1.8,Sí,2.9,Digital
+STU145,14,2.7,2.1,No,3.1,Digital
+STU146,10,3.2,0.8,No,4.4,Físico
+STU147,15,3.1,2.3,Sí,2.9,Físico
+STU148,10,1.8,2.4,Sí,1.9,Asistido por IA
+STU149,9,4.2,1.9,No,2.9,Físico
+STU150,15,5.8,0.1,Sí,3.0,Asistido por IA
+STU010,11,3.0,1.2,Sí,2.1,Digital
+STU151,12,-2.5,1.0,No,3.0,Físico
+STU152,13,4.0,,Sí,2.0,Asistido por IA
+STU153,25,3.5,1.5,No,2.5,Físico
+STU154,9,2.0,1.8,No,30.0,Físico
