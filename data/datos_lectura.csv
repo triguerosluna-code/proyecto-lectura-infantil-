@@ -1,0 +1,6 @@
+student_id,age,screen_time_hours,reading_time_hours,ai_tool_user,social_time_hours,reading_format
+STU001,10,3.5,1.0,Sí,2.0,Asistido por IA
+STU002,14,5.0,0.5,Sí,1.5,Digital
+STU003,8,1.5,2.0,No,4.0,Físico
+STU004,12,4.0,1.5,Sí,2.5,Asistido por IA
+STU005,16,6.0,0.0,Sí,1.0,Digital
